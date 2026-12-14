@@ -1,0 +1,67 @@
+{
+  "admin": {
+    "password": "3e2998378ae347d6820272e62bca3ba52e557a4bc793325ee28f0cdc4c4c8b67",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1796612167.8189955
+  },
+  "asissarkar": {
+    "password": "269b79728a7288b91eb53dbc8e7cd8f4e2aee47043a64866c10aa0d5f58114c1",
+    "is_admin": false,
+    "credits": 0,
+    "guilds": [
+      {
+        "guild_id": "3107340800",
+        "clan_id": "3107340800",
+        "count": 4,
+        "region": "BD",
+        "at": 1796612271.4299877
+      },
+      {
+        "guild_id": "3107340800",
+        "clan_id": "3107340800",
+        "count": 4,
+        "region": "BD",
+        "at": 1796627125.8626268
+      },
+      {
+        "guild_id": "3107340800",
+        "clan_id": "3107340800",
+        "count": 4,
+        "region": "BD",
+        "at": 1796627177.655684
+      },
+      {
+        "guild_id": "3107340800",
+        "clan_id": "3107340800",
+        "count": 4,
+        "region": "BD",
+        "at": 1796627261.328481
+      },
+      {
+        "guild_id": "3107340800",
+        "clan_id": "3107340800",
+        "count": 4,
+        "region": "BD",
+        "at": 1796627305.6296203
+      }
+    ],
+    "created": 1796612167.8747735
+  },
+  "asissarkar1": {
+    "password": "01c21296757b2bd9a7adf4928a97fe5d01c414983264bc75c5119ae751fe5e75",
+    "is_admin": false,
+    "credits": 16,
+    "guilds": [
+      {
+        "guild_id": "3107340800",
+        "clan_id": "3107340800",
+        "count": 4,
+        "region": "BD",
+        "at": 1796637242.3156865
+      }
+    ],
+    "created": 1796637218.7406049
+  }
+}
